@@ -363,6 +363,7 @@ h1, h2, h3 {
 }
 .discover-section {
     padding: 100px 7%;
+    position: relative;
 }
 .discover-heading {
     max-width: 500px;
@@ -372,11 +373,20 @@ h1, h2, h3 {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 40px;
+    position: relative;
 }
 .discover-card {
-    padding-top: 20px;
+    padding: 28px 24px;
+    background-color: #ebe5d8;
     border-top: 1px solid #c9c0ae;
     transition: transform 0.3s ease;
+}
+.discover-card:nth-of-type(2)  {
+    background-color: #e5e6dc;
+    margin-top: 60px;
+}
+.discover-card:nth-of-type(3) {
+    background-color: #eee2d9;
 }
 .discover-heading h2 {
     font-size: 60px;
@@ -394,15 +404,18 @@ h1, h2, h3 {
 }
 .discover-card span {
     color: #8a759d;
-    letter-spacing: 2px;
+    letter-spacing: 2.5px;
     font-size: 10px;
     font-family: 'Alegreya Sans', sans-serif;
+    display: block;
+    margin-bottom: 24px;
+    
 }
 .discover-card h3 {
     font-size: 29px;
     font-weight: 500;
     line-height: 1.15;
-    margin: 20px 0 15px;
+    margin: 0 0 15px;
 }
 .discover-card p {
      color: #777568;
@@ -471,4 +484,41 @@ h1, h2, h3 {
     color: #8a759d;
     border-top: 1px dashed #c9c0ae;
     padding-top: 15px;
+}
+.discover-card:nth-child(2) {
+    margin-top: 60px;
+}
+.floating-photo {
+    position: absolute;
+    background-color: #fffaf0;
+    z-index: 3;
+    width: 255px;
+    padding: 7px;
+    box-shadow: 2px 5px 14px rgba(0, 0, 0, 0.15);
+    pointer-events: none;
+}
+.streets-photo {
+    top: -75px;
+    left: -45px;
+    height: 135px;
+    transform: rotate(-8deg);
+}
+.floating-photo img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.markets-photo {
+    top: -65px;
+    right: -35px;
+    height: 170px;
+    transform: rotate(7deg);
+}
+.evenings-photo {
+    bottom: -65px;
+    height: 160px;
+    transform: rotate(-5deg);
+    left: 35%;
+    right: 20%;
 }
