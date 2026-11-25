@@ -522,3 +522,22 @@ h1, h2, h3 {
     left: 35%;
     right: 20%;
 }
+.atlas-page {
+    padding: 150px 7% 80px;
+}
+.atlas-intro {
+    max-width: 650px;
+    margin-bottom: 70px;
+}
+.atlas-intro h1 {
+    font-size: 85px;
+    font-weight: 500;
+    line-height: 1;
+    margin: 20px 0;
+}
+.atlas-intro > p:last-child {
+    max-width: 480px;
+    color: #777568;
+    font-size: 17px;
+    line-height: 1.8;
+}
