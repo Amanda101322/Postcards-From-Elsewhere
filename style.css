@@ -673,3 +673,44 @@ h1, h2, h3 {
     height: auto;
     margin: 0 auto;
 }
+.about-page {
+    padding: 120px 7% 80px;
+}
+.about-top {
+    max-width: 750px;
+    margin-bottom: 80px;
+}
+.about-top h1 {
+    font-size: 75px;
+    margin: 15px 0 20px;
+}
+.about-text {
+    font-size: 17px;
+    color: #777568;
+    line-height: 1.8;
+    max-width: 550px;
+}
+.about-story {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 70px;
+    margin-bottom: 100px;
+}
+.story-text h2 {
+    font-size: 48px;
+    font-weight: 500;
+    margin: 15px 0;
+}
+.story-text > p:not(.intro) {
+    color: #777568;
+    font-size: 16px; 
+    line-height: 1.8;
+    margin-bottom:  15px;
+}
+.about-photo img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+    display: block;
+}
