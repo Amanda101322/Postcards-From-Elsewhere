@@ -17,7 +17,7 @@ It's a little world of its own, and I hope you enjoy exploring it as much as I e
 - **Destinations** - Explore Aurelia, Everdawn, and Velmora, each with its own atmosphere, scenery, and character.
 - **About** - A little introduction to the person behind the daydreams.
 
-<p align="center"><img src="./images/last.png" alt="Postcards From Elsewhere Atlas" width="600">
+<p align="center"><img src="./images/last-image.png" alt="Postcards From Elsewhere Atlas" width="600">
 </p>
 
 ## Design & Aesthetic
@@ -44,6 +44,8 @@ I wanted the website to feel like opening an old travel scrapbook, finding a for
 - CSS flower bloom animation
 - Custom styling and decorative elements
 - Interactive hover effects
+- Sticky footer
+- AI-generated illustrations
 
 ## Built With
 
