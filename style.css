@@ -850,3 +850,79 @@ h1, h2, h3 {
     font-style: italic;
     padding-top: 8px;
 }
+.destination-card a {
+    color: #536448;
+    text-decoration: none;
+}
+.destination-card a:hover {
+    color: #b96f61;
+}
+/* Decorative homepage flower */
+.bloom {
+    position: absolute;
+    width: 420px;
+    height: 520px;
+    top: 220px;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0.28;
+    z-index: 0;
+    pointer-events: none;
+    animation: flower-sway 6s ease-in-out infinite;
+}
+
+/* Stem */
+.bloom::before {
+    content: "";
+    position: absolute;
+    width: 12px;
+    height: 330px;
+    background: #829477;
+    border-radius: 50%;
+    left: 204px;
+    top: 160px;
+    transform: rotate(5deg);
+}
+
+/* Petals */
+.petal {
+    position: absolute;
+    width: 115px;
+    height: 190px;
+    background: #df9998;
+    border-radius: 50% 50% 45% 45%;
+    left: 152px;
+    top: 0;
+    transform-origin: 50% 100%;
+    transform: rotate(var(--angle)) translateY(-65px) scale(0);
+    animation: bloom 1.8s ease-out forwards;
+}
+
+.petal:nth-child(1) { --angle: 0deg; }
+.petal:nth-child(2) { --angle: 60deg; animation-delay: .1s; }
+.petal:nth-child(3) { --angle: 120deg; animation-delay: .2s; }
+.petal:nth-child(4) { --angle: 180deg; animation-delay: .3s; }
+.petal:nth-child(5) { --angle: 240deg; animation-delay: .4s; }
+.petal:nth-child(6) { --angle: 300deg; animation-delay: .5s; }
+
+.flower-center {
+    position: absolute;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    background: #d5a45c;
+    top: 115px;
+    left: 177px;
+    z-index: 2;
+}
+
+@keyframes bloom {
+    to {
+        transform: rotate(var(--angle)) translateY(-65px) scale(1);
+    }
+}
+
+@keyframes flower-sway {
+    0%, 100% { rotate: -2deg; }
+    50% { rotate: 2deg; }
+}
