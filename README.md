@@ -3,7 +3,7 @@ Welcome to **Postcards From Elsewhere**...a little escape into places that don't
 
 **Live Site:** https://postcards-from-elsewhere.vercel.app/
 
-<p align="center"><img src="edge-thumnail.png" alt="Postcards From Elsewhere Homepage" width="600">
+<p align="center"><img src="./images/edge-thumnail.png" alt="Postcards From Elsewhere Homepage" width="600">
 </p>
 
 Postcards From Elsewhere is a fictional travel website filled with imaginary destinations, dreamy landscapes, and little discoveries from somewhere beyond the familiar.
@@ -17,8 +17,7 @@ It's a little world of its own, and I hope you enjoy exploring it as much as I e
 - **Destinations** - Explore Aurelia, Everdawn, and Velmora, each with its own atmosphere, scenery, and character.
 - **About** - A little introduction to the person behind the daydreams.
 
-<p align="center">
-<img src="last.png" alt="Postcards From Elsewhere Atlas" width="600">
+<p align="center"><img src="./images/last.png" alt="Postcards From Elsewhere Atlas" width="600">
 </p>
 
 ## Design & Aesthetic
@@ -34,8 +33,7 @@ I wanted the website to feel like opening an old travel scrapbook, finding a for
 - Layered images, postcards, and little decorative details
 - A blooming flower animation for a touch of whimsy
 
-<p align="center">
-<img src="destination.png" alt="Postcards From Elsewhere Destination Page" width="600">
+<p align="center"><img src="./images/destination.png" alt="Postcards From Elsewhere Destination Page" width="600">
 </p>
 
 ## Features
