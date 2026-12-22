@@ -7,22 +7,18 @@ Welcome to **Postcards From Elsewhere**...a little escape into places that don't
 </p>
 
 Postcards From Elsewhere is a fictional travel website filled with imaginary destinations, dreamy landscapes, and little discoveries from somewhere beyond the familiar.
-I wanted to make something fun and creative, but also something that felt like an escape. A place where I could build entire worlds, imagine somewhere different, and let my creativity wander a little.
+Take this as my idea of an escape. Built a place where I could build entire worlds, imagine somewhere different, and let my creativity wander a little.
 Rather than creating a traditional travel website, I decided to explore what it might look like to travel through places that exist only in my imagination.
 It's a little world of its own, and I hope you enjoy exploring it as much as I enjoyed bringing it to life.
 
 ## What's Inside:
 
-- **The Atlas** - A collection of maps exploring the geography and little corners of my imaginary worlds.
 - **Destinations** - Explore Aurelia, Everdawn, and Velmora, each with its own atmosphere, scenery, and character.
 - **About** - A little introduction to the person behind the daydreams.
 
-<p align="center"><img src="./images/last-image.png" alt="Postcards From Elsewhere Atlas" width="600">
-</p>
-
 ## Design & Aesthetic
 
-I wanted the website to feel like opening an old travel scrapbook, finding a forgotten postcard, or stumbling across somewhere you wish you could visit.
+Looks and feels like opening an old travel scrapbook, finding a forgotten postcard, or stumbling across somewhere you wish you could visit.
 
 **Visual Language:**
 
@@ -74,5 +70,3 @@ No framework or build process is required.
 A student, beginner coder, and enthusiastic daydreamer who enjoys making things, exploring ideas, and occasionally disappearing into imaginary worlds.
 
 Built with curiosity, creativity, and probably a little too much daydreaming.
-
-Pages, places, and little details brought to life one line of code at a time.
