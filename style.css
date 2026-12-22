@@ -545,41 +545,6 @@ h1, h2, h3 {
     left: 35%;
     right: 20%;
 }
-.atlas-page {
-    padding: 115px 7% 80px;
-}
-.atlas-intro {
-    margin-bottom: 45px;
-    max-width: 650px;
-}
-.atlas-intro > p:last-child {
-    color: #777568;
-    line-height: 1.8;
-    font-size: 17px;
-}
-.atlas-intro h1 {
-    font-size: 85px;
-    margin-top: 15px;
-    font-weight: 500;
-    line-height: 1;
-}
-.atlas-intro > p:last-child {
-    color: #777568;
-    font-size: 17px;
-    line-height: 1.8;
-}
-.atlas-collection {
-    width: 100%;
-}
-.atlas-collection-heading {
-    margin-bottom: 45px;
-}
-.atlas-collection-heading h2,
-.regional-maps-heading h2 {
-    font-size: 52px;
-    font-weight: 500;
-    margin-top: 15px;
-}
 .world-map-entry {
     background-color: #ebe5d8;
     padding: 20px;
@@ -589,15 +554,7 @@ h1, h2, h3 {
     width: 100%;
 
 }
-.atlas-map-title {
-    display: flex;
-    justify-content: space-between;
-    padding: 5px 5px 20px;
-    font-family: 'Alegreya Sans', sans-serif;
-    color: #777568;
-    letter-spacing: 2px;
-    font-size: 11px;
-}
+
 .world-map-caption {
     display: flex;
     align-items: center;
@@ -656,19 +613,6 @@ h1, h2, h3 {
     font-size: 36px;
     font-weight: 500;
     margin-bottom: 8px;
-}
-.atlas-closing-note h3 {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 38px;
-    font-weight: 500;
-    font-style: italic;
-}
-.atlas-closing-note {
-    margin-top: 100px;
-    padding: 35px 0;
-    border-top: 1px solid #c9c0ae;
-    text-align: center;
-    border-bottom: 1px solid #c9c0ae;
 }
 .regional-map-info p {
     font-size: 15px;
