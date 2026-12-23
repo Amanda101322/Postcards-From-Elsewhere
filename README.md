@@ -1,6 +1,6 @@
 Welcome to **Postcards From Elsewhere**...an imaginary world for places.
 **Live Site** https://postcards-from-elsewhere.vercel.app/
-<p align="./images/readme-thumbnail.png" alt="Postcards From Elsewhere Homepage" width="600"></p>
+<p align="center"><img src="./images/readme-thumbnail.png" alt="Postcards From Elsewhere Homepage" width="600"></p>
 
 Postcards From Elsewhere is a fictional travel website. I've done my best to fill it with little discoveries, imaginary destinations, etc from elsewhere.
 It's my idea of an escape for me where my creativity can wander a little. I hope you enjoy exploring it as much as I enjoyed bringing it to life.
