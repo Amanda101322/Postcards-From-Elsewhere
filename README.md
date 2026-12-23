@@ -1,72 +1,45 @@
-# Postcards-From-Elsewhere
-Welcome to **Postcards From Elsewhere**...a little escape into places that don't exist.
+Welcome to **Postcards From Elsewhere**...an imaginary world for places.
+**Live Site** https://postcards-from-elsewhere.vercel.app/
+<p align="./images/readme-thumbnail.png" alt="Postcards From Elsewhere Homepage" width="600"></p>
 
-**Live Site:** https://postcards-from-elsewhere.vercel.app/
+Postcards From Elsewhere is a fictional travel website. I've done my best to fill it with little discoveries, imaginary destinations, etc from elsewhere.
+It's my idea of an escape for me where my creativity can wander a little. I hope you enjoy exploring it as much as I enjoyed bringing it to life.
 
-<p align="center"><img src="./images/edge-thumnail.png" alt="Postcards From Elsewhere Homepage" width="600">
-</p>
+## What's Inside
+**Destinations**: Explore Aurelia, Everdawn, and Velmora, each with its own vibe and scenery.
+**About**: Talks about what made the site be built in the first place.
+**A little about the creator**: A page the author(me) talks about her inspiration and kinda introduces herself.
 
-Postcards From Elsewhere is a fictional travel website filled with imaginary destinations, dreamy landscapes, and little discoveries from somewhere beyond the familiar.
-Take this as my idea of an escape. Built a place where I could build entire worlds, imagine somewhere different, and let my creativity wander a little.
-Rather than creating a traditional travel website, I decided to explore what it might look like to travel through places that exist only in my imagination.
-It's a little world of its own, and I hope you enjoy exploring it as much as I enjoyed bringing it to life.
+## Design
+Made to look like an old travel scrapbook or a travel journal someone stumbled across.
 
-## What's Inside:
-
-- **Destinations** - Explore Aurelia, Everdawn, and Velmora, each with its own atmosphere, scenery, and character.
-- **About** - A little introduction to the person behind the daydreams.
-
-## Design & Aesthetic
-
-Looks and feels like opening an old travel scrapbook, finding a forgotten postcard, or stumbling across somewhere you wish you could visit.
-
-**Visual Language:**
-
-- Warm paper and earthy tones
-- Soft sage, dusty rose, and muted colours
-- Serif typography and handwritten accents
-- Scrapbook-inspired layouts
-- Layered images, postcards, and little decorative details
-- A blooming flower animation for a touch of whimsy
-
-<p align="center"><img src="./images/destination.png" alt="Postcards From Elsewhere Destination Page" width="600">
-</p>
+## Visual Language
+* Warm paper and brown tones
+* Light green, rose and other muted colors
+* Serif typography and handwritten style fonts
+* Scattered postcards as decorative details
+* A blooming flower animation on the homepage
+<p align="center">
+<img src="./images/destination.png" alt="Postcards From Elswhere Destination Page" width="600"></p>
 
 ## Features
-
-- Multi-page fictional travel experience
-- Imaginary destinations and world maps
-- Scrapbook-inspired visual details
-- CSS flower bloom animation
-- Custom styling and decorative elements
-- Interactive hover effects
+- Three imaginary destinations
 - Sticky footer
-- AI-generated illustrations
+- Interactive hover effects
+- Postcard-inspired destination designs
+- CSS flower bloom animation
+- Custom styling and some decorative elements
 
 ## Built With
-
-- **HTML5**
-- **CSS3**
-
-No frameworks or JavaScript. Just HTML, CSS, and a lot of imagination.
+- HTML5
+- CSS3
 
 ## Local Setup
+To view Postcards From Elsewhere locally on your computer, you don't need any framework or buildprocess. Just: 
+1. Clone the repo: 
+git clone https://github.com/Amanda101322/Postcards-From-Elsewhere
+2. Open the project folder in your code editor or file manager.
+3. Launch the site: Open index.html in your browser.
 
-To view Postcards From Elsewhere locally on your machine:
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/Amanda101322/Postcards-From-Elsewhere
-   ```
-2. **Open the project folder** in your code editor or file manager.
-3. **Launch the site:** Open `index.html` in your browser.
-
-No framework or build process is required.
-
-## Author
-
-**Amanda**
-
-A student, beginner coder, and enthusiastic daydreamer who enjoys making things, exploring ideas, and occasionally disappearing into imaginary worlds.
-
-Built with curiosity, creativity, and probably a little too much daydreaming.
+## Credits
+Most photographs, fonts and other assets used in the project are not mine but external and are thus credited to their respective creators and sources(couldn't find original names).
